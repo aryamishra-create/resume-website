@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arya Mishra - Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #2ecc71;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+    }
+    h2 {
+      color: #2ecc71;
+      border-bottom: 2px solid #2ecc71;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style: square;
+      padding-left: 20px;
+    }
+    .section {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Arya Mishra</h1>
+  <p>Operation Executive & Designer</p>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>Profile</h2>
+    <p>
+      As a highly motivated and organized individual, I bring a strong work ethic and passion for learning to everything I do. 
+      With a background in the service industry, I have developed strong communication skills and active listening abilities.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Contact</h2>
+    <p>📞 9588236704</p>
+    <p>📧 aryamishra161@gmail.com</p>
+    <p>📍 Gahlot Nagar, Jhotwara, Jaipur</p>
+  </div>
+
+  <div class="section">
+    <h2>Expertise</h2>
+    <ul>
+      <li>Management Skills</li>
+      <li>Creative Thinking</li>
+      <li>Social Media</li>
+      <li>Negotiation</li>
+      <li>Critical Thinking</li>
+      <li>Leadership</li>
+      <li>Designing</li>
+      <li>Email Drafting</li
